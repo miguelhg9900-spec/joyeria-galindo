@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  catalogo.html  -  PÁGINA DEL CATÁLOGO de Joyería Galindo
+  ============================================================
+  Muestra todos los productos con filtros. El filtro viaja en la dirección:
+     catalogo.html                              -> todas las piezas
+     catalogo.html?cat=Relojes                  -> solo relojes
+     catalogo.html?cat=Relojes&tag=Di%20Mario   -> relojes de una marca
+  El menú y las tarjetas del inicio apuntan a esas direcciones.
+
+  Los filtros, el título y las tarjetas los dibuja app.js a partir de
+  los datos de datos.js. Aquí solo están los "huecos" donde se dibujan.
+  ============================================================
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo | Joyería Galindo</title>
+<meta name="description" content="Catálogo de Joyería Galindo: relojes, cadenas, anillos y pulseras. Pide por WhatsApp con asesoría directa.">
+<meta name="theme-color" content="#14100b">
+<link rel="icon" href="diamante_galindo_transparente.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="estilos.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body data-pagina="catalogo">
+
+<!-- pagina-top deja espacio para que el encabezado fijo no tape el título -->
+<section class="seccion pagina-top" id="catalogo">
+  <div class="titulo">
+    <small>Catálogo</small>
+    <h2 id="cat-titulo">Nuestro <em>catálogo</em></h2>
+    <div class="orn">◆</div>
+  </div>
+
+  <div class="filtros" id="filtros"></div>        <!-- Todos / Cadenas / Anillos... -->
+  <div class="subfiltros" id="subfiltros"></div>  <!-- marcas o subcategorías -->
+  <p class="estado" id="estado"></p>              <!-- "Relojes · Di Mario — 18 piezas" -->
+
+  <div class="grid" id="grid"></div>              <!-- aquí se dibujan las tarjetas -->
+</section>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

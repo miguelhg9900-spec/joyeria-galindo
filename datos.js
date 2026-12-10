@@ -1,0 +1,125 @@
+/* ============================================================
+   datos.js  -  LO QUE MÁS VAS A EDITAR
+   Aquí viven los datos de la tienda. La página los lee y se arma sola.
+   Tiene 3 partes: CONFIG, MENU y PRODUCTOS.
+   ============================================================ */
+
+/* ---------- 1. CONFIG: datos de contacto (se cambian una sola vez) ---------- */
+const CONFIG = {
+  whatsapp:  "573115411820",                       // 57 = Colombia, sin espacios ni signos
+  telefono:  "+57 311 541 1820",                   // como se ve en el pie de página
+  horario:   "Lun a Sáb: 9:00 a.m. - 7:00 p.m.",   // CAMBIA por el horario real
+  direccion: "Tu dirección aquí",                  // CAMBIA por la dirección real
+  facebook:  "https://www.facebook.com/profile.php?id=61594991561558",
+  instagram: "https://www.instagram.com/joyeriagalindomalaga/",
+  tiktok:    "https://www.tiktok.com/@joyerhexwl1?_r=1&_t=ZS-9AVIpdvqvYb"
+};
+
+/* ---------- 2. MENU: categorías y sus subcategorías ----------
+   De aquí salen solos: el menú de arriba, los filtros del catálogo,
+   las tarjetas de categorías del inicio y los enlaces del pie.
+     cat    -> nombre de la categoría
+     icono  -> ícono de Font Awesome para la tarjeta del inicio
+     subs   -> subcategorías (para relojes son las marcas)
+   Cuando llegue una marca nueva, agrégala a la lista "subs" de Relojes,
+   y en cada reloj ponla en "tags" EXACTAMENTE igual escrita. */
+const MENU = [
+  { cat: "Cadenas",  icono: "fa-link",  subs: ["Oro italiano", "Oro nacional"] },
+  { cat: "Anillos",  icono: "fa-ring",  subs: ["Oro blanco", "Oro rosado"] },
+  { cat: "Pulseras", icono: "fa-gem",   subs: ["10 K", "14 K", "18 K"] },
+  { cat: "Relojes",  icono: "fa-clock", subs: ["Giovanni Valentino", "Di Mario"] }
+];
+
+/* ---------- 3. PRODUCTOS ----------
+   Cada producto es un bloque { ... } separado por coma.
+     id         -> número único (no repetir)
+     nombre     -> como se ve en la tarjeta y en el pedido de WhatsApp
+     cat        -> debe ser una de las categorías de MENU
+     tags       -> la subcategoría o marca, escrita IGUAL que en MENU
+     detalle    -> textos cortos bajo la foto, por ejemplo ["Sapphire", "Dama"]
+     precio     -> solo número en pesos, sin puntos ni $. Con null dice "Consultar precio"
+     fotos      -> lista de fotos; la primera es la principal
+     destacado  -> (opcional) true = aparece en "Piezas destacadas" del INICIO.
+                   Ojo: en el inicio solo salen joyas, los relojes no.
+
+   Ejemplo de una cadena destacada (cópialo y cámbialo):
+   { id: 100, nombre: "Cadena Eslabón Cubano", cat: "Cadenas", tags: ["Oro italiano"],
+     detalle: ["Oro 18 K"], precio: 2500000, fotos: ["fotos/cadenas/cubano-1.jpg"], destacado: true },
+   ---------------------------------------------------------- */
+const PRODUCTOS = [
+  { id: 1, nombre: "Giovanni Valentino 8485SRS-M (1)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-1-solo.jpg", "fotos/giovanni-valentino/8485srs-m-1-caja.jpg"] },
+  { id: 2, nombre: "Giovanni Valentino 8485SRS-M (2)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-2-solo.jpg", "fotos/giovanni-valentino/8485srs-m-2-caja.jpg"] },
+  { id: 3, nombre: "Giovanni Valentino 8485SRS-M (3)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-3-solo.jpg", "fotos/giovanni-valentino/8485srs-m-3-caja.jpg"] },
+  { id: 4, nombre: "Giovanni Valentino 8485SRS-M (4)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-4-solo.jpg", "fotos/giovanni-valentino/8485srs-m-4-caja.jpg"] },
+  { id: 5, nombre: "Giovanni Valentino 8485SRS-M (5)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-5-solo.jpg", "fotos/giovanni-valentino/8485srs-m-5-caja.jpg"] },
+  { id: 6, nombre: "Giovanni Valentino 8485SRS-M (6)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 949000,
+    fotos: ["fotos/giovanni-valentino/8485srs-m-6-solo.jpg", "fotos/giovanni-valentino/8485srs-m-6-caja.jpg"] },
+  { id: 7, nombre: "Giovanni Valentino 810SRS-M", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Quartz"], precio: 1049900,
+    fotos: ["fotos/giovanni-valentino/810srs-m-solo.jpg", "fotos/giovanni-valentino/810srs-m-caja.jpg"] },
+  { id: 8, nombre: "Giovanni Valentino 7210SRS-M", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire"], precio: 1049900,
+    fotos: ["fotos/giovanni-valentino/7210srs-m-solo.jpg", "fotos/giovanni-valentino/7210srs-m-caja.jpg"] },
+  { id: 9, nombre: "Giovanni Valentino 8485SRS-L (1)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 1049900,
+    fotos: ["fotos/giovanni-valentino/8485srs-l-1-solo.jpg", "fotos/giovanni-valentino/8485srs-l-1-caja.jpg"] },
+  { id: 10, nombre: "Giovanni Valentino 8485SRS-L (2)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 1049900,
+    fotos: ["fotos/giovanni-valentino/8485srs-l-2-solo.jpg", "fotos/giovanni-valentino/8485srs-l-2-caja.jpg"] },
+  { id: 11, nombre: "Giovanni Valentino 8485SRS-L (3)", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 1049900,
+    fotos: ["fotos/giovanni-valentino/8485srs-l-3-solo.jpg", "fotos/giovanni-valentino/8485srs-l-3-caja.jpg"] },
+  { id: 12, nombre: "Giovanni Valentino S3701M", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Quartz", "Dama"], precio: 549900,
+    fotos: ["fotos/giovanni-valentino/s3701m-solo.jpg", "fotos/giovanni-valentino/s3701m-caja.jpg"] },
+  { id: 13, nombre: "Giovanni Valentino S3827M", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 749900,
+    fotos: ["fotos/giovanni-valentino/s3827m-solo.jpg", "fotos/giovanni-valentino/s3827m-caja.jpg"] },
+  { id: 14, nombre: "Giovanni Valentino TS505", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 599900,
+    fotos: ["fotos/giovanni-valentino/ts505-solo.jpg", "fotos/giovanni-valentino/ts505-caja.jpg"] },
+  { id: 15, nombre: "Giovanni Valentino 7757SSL", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 549900,
+    fotos: ["fotos/giovanni-valentino/7757ssl-solo.jpg", "fotos/giovanni-valentino/7757ssl-caja.jpg"] },
+  { id: 16, nombre: "Giovanni Valentino 7045STSL", cat: "Relojes", tags: ["Giovanni Valentino"], detalle: ["Sapphire", "Dama"], precio: 749900,
+    fotos: ["fotos/giovanni-valentino/7045stsl-solo.jpg", "fotos/giovanni-valentino/7045stsl-caja.jpg"] },
+  { id: 17, nombre: "Di Mario 250170G", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1499900,
+    fotos: ["fotos/di-mario/250170g-solo.jpg", "fotos/di-mario/250170g-caja.jpg"] },
+  { id: 18, nombre: "Di Mario FC1615", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 899900,
+    fotos: ["fotos/di-mario/fc1615-solo.jpg", "fotos/di-mario/fc1615-caja.jpg"] },
+  { id: 19, nombre: "Di Mario FC1502", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 799900,
+    fotos: ["fotos/di-mario/fc1502-solo.jpg"] },
+  { id: 20, nombre: "Di Mario FM5500", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 849900,
+    fotos: ["fotos/di-mario/fm5500-solo.jpg", "fotos/di-mario/fm5500-caja.jpg"] },
+  { id: 21, nombre: "Di Mario FG1515 (1)", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 649900,
+    fotos: ["fotos/di-mario/fg1515-1-solo.jpg", "fotos/di-mario/fg1515-1-caja.jpg"] },
+  { id: 22, nombre: "Di Mario FA9315", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 999900,
+    fotos: ["fotos/di-mario/fa9315-solo.jpg", "fotos/di-mario/fa9315-caja.jpg"] },
+  { id: 23, nombre: "Di Mario FG1510", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: null,
+    fotos: ["fotos/di-mario/fg1510-solo.jpg", "fotos/di-mario/fg1510-caja.jpg"] },
+  { id: 24, nombre: "Di Mario ZE1023 (1)", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1099900,
+    fotos: ["fotos/di-mario/ze1023-1-solo.jpg", "fotos/di-mario/ze1023-1-caja.jpg"] },
+  { id: 25, nombre: "Di Mario CS0180G", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1549900,
+    fotos: ["fotos/di-mario/cs0180g-solo.jpg", "fotos/di-mario/cs0180g-caja.jpg"] },
+  { id: 26, nombre: "Di Mario FA9509", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: null,
+    fotos: ["fotos/di-mario/fa9509-solo.jpg", "fotos/di-mario/fa9509-caja.jpg"] },
+  { id: 27, nombre: "Di Mario ZE1023 (2)", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1099900,
+    fotos: ["fotos/di-mario/ze1023-2-solo.jpg", "fotos/di-mario/ze1023-2-caja.jpg"] },
+  { id: 28, nombre: "Di Mario ZG4179", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1099900,
+    fotos: ["fotos/di-mario/zg4179-solo.jpg"] },
+  { id: 29, nombre: "Di Mario ZF1116", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 849900,
+    fotos: ["fotos/di-mario/zf1116-solo.jpg", "fotos/di-mario/zf1116-caja.jpg"] },
+  { id: 30, nombre: "Di Mario FC0520", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 649900,
+    fotos: ["fotos/di-mario/fc0520-solo.jpg", "fotos/di-mario/fc0520-caja.jpg"] },
+  { id: 31, nombre: "Di Mario ZS0170G", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1549900,
+    fotos: ["fotos/di-mario/zs0170g-solo.jpg", "fotos/di-mario/zs0170g-caja.jpg"] },
+  { id: 32, nombre: "Di Mario ZE1742", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Hombre"], precio: 1099900,
+    fotos: ["fotos/di-mario/ze1742-solo.jpg", "fotos/di-mario/ze1742-caja.jpg"] },
+  { id: 33, nombre: "Di Mario FA9323", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 1099900,
+    fotos: ["fotos/di-mario/fa9323-solo.jpg", "fotos/di-mario/fa9323-caja.jpg"] },
+  { id: 34, nombre: "Di Mario FG1515 (2)", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire"], precio: 649900,
+    fotos: ["fotos/di-mario/fg1515-2-solo.jpg", "fotos/di-mario/fg1515-2-caja.jpg"] }
+];
+
+/* Rellena lo que falte, para que ningún producto rompa la página */
+PRODUCTOS.forEach(function (p) {
+  p.tags = p.tags || [];
+  p.fotos = p.fotos || [];
+  p.detalle = p.detalle || [];
+});
