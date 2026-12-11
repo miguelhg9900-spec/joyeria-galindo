@@ -27,7 +27,7 @@ const MENU = [
   { cat: "Cadenas",  icono: "fa-link",  subs: ["Oro italiano", "Oro nacional"] },
   { cat: "Anillos",  icono: "fa-ring",  subs: ["Oro blanco", "Oro rosado"] },
   { cat: "Pulseras", icono: "fa-gem",   subs: ["10 K", "14 K", "18 K"] },
-  { cat: "Relojes",  icono: "fa-clock", subs: ["Giovanni Valentino", "Di Mario"] }
+  { cat: "Relojes",  icono: "fa-clock", subs: ["Giovanni Valentino", "Di Mario", "Yess"] }
 ];
 
 /* ---------- 3. PRODUCTOS ----------
@@ -160,7 +160,41 @@ const PRODUCTOS = [
   { id: 56, nombre: "Di Mario FG1507", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Dama"], precio: 649900,
     fotos: ["fotos/di-mario/fg1507-solo.jpg", "fotos/di-mario/fg1507-caja.jpg"] },
   { id: 57, nombre: "Di Mario CS5150LS", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Dama"], precio: 1549900,
-    fotos: ["fotos/di-mario/cs5150ls-solo.jpg", "fotos/di-mario/cs5150ls-caja.jpg"] }
+    fotos: ["fotos/di-mario/cs5150ls-solo.jpg", "fotos/di-mario/cs5150ls-caja.jpg"] },
+  { id: 58, nombre: "Yess YPZ", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 210000,
+    fotos: ["fotos/yess-web/ypz-solo.jpg", "fotos/yess-web/ypz-caja.jpg"] },
+  { id: 59, nombre: "Yess SMT241019", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/smt241019-solo.jpg", "fotos/yess-web/smt241019-caja.jpg"] },
+  { id: 60, nombre: "Yess Y24076G", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 269900,
+    fotos: ["fotos/yess-web/y24076g-solo.jpg", "fotos/yess-web/y24076g-caja.jpg"] },
+  { id: 61, nombre: "Yess Y23021", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 269900,
+    fotos: ["fotos/yess-web/y23021-solo.jpg", "fotos/yess-web/y23021-caja.jpg"] },
+  { id: 62, nombre: "Yess S194905", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
+    fotos: ["fotos/yess-web/s194905-solo.jpg", "fotos/yess-web/s194905-caja.jpg"] },
+  { id: 63, nombre: "Yess Y23055", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/y23055-solo.jpg", "fotos/yess-web/y23055-caja.jpg"] },
+  { id: 64, nombre: "Yess S1021", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 199900,
+    fotos: ["fotos/yess-web/s1021-solo.jpg", "fotos/yess-web/s1021-caja.jpg"] },
+  { id: 65, nombre: "Yess 1221G", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
+    fotos: ["fotos/yess-web/1221g-solo.jpg", "fotos/yess-web/1221g-caja.jpg"] },
+  { id: 66, nombre: "Yess SMT230902 (1)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/smt230902-1-solo.jpg", "fotos/yess-web/smt230902-1-caja.jpg"] },
+  { id: 67, nombre: "Yess SM19909", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 179900,
+    fotos: ["fotos/yess-web/sm19909-solo.jpg", "fotos/yess-web/sm19909-caja.jpg"] },
+  { id: 68, nombre: "Yess S20145A", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
+    fotos: ["fotos/yess-web/s20145a-solo.jpg", "fotos/yess-web/s20145a-caja.jpg"] },
+  { id: 69, nombre: "Yess Y23066", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/y23066-solo.jpg", "fotos/yess-web/y23066-caja.jpg"] },
+  { id: 70, nombre: "Yess 1204L", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
+    fotos: ["fotos/yess-web/1204l-solo.jpg", "fotos/yess-web/1204l-caja.jpg"] },
+  { id: 71, nombre: "Yess SMT230902 (2)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/smt230902-2-solo.jpg", "fotos/yess-web/smt230902-2-caja.jpg"] },
+  { id: 72, nombre: "Yess Y24072", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
+    fotos: ["fotos/yess-web/y24072-solo.jpg", "fotos/yess-web/y24072-caja.jpg"] },
+  { id: 73, nombre: "Yess SMT230908", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
+    fotos: ["fotos/yess-web/smt230908-solo.jpg", "fotos/yess-web/smt230908-caja.jpg"] },
+  { id: 74, nombre: "Yess EA3245", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
+    fotos: ["fotos/yess-web/ea3245-solo.jpg", "fotos/yess-web/ea3245-caja.jpg"] }
 ];
 
 /* Rellena lo que falte, para que ningún producto rompa la página */
