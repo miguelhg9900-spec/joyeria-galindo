@@ -6,10 +6,10 @@
 
 /* ---------- 1. CONFIG: datos de contacto (se cambian una sola vez) ---------- */
 const CONFIG = {
-  whatsapp:  "573115411820",                       // 57 = Colombia, sin espacios ni signos
-  telefono:  "+57 311 541 1820",                   // como se ve en el pie de página
+  whatsapp:  "573157058575",                       // 57 = Colombia, sin espacios ni signos
+  telefono:  "+57 315 705 8575",                   // como se ve en el pie de página
   horario:   "Lun a Sáb: 9:00 a.m. - 7:00 p.m.",   // CAMBIA por el horario real
-  direccion: "Tu dirección aquí",                  // CAMBIA por la dirección real
+  direccion: "Cra 8 #11-23, Local 118, Galería Comercial Terrazas",
   facebook:  "https://www.facebook.com/profile.php?id=61594991561558",
   instagram: "https://www.instagram.com/joyeriagalindomalaga/",
   tiktok:    "https://www.tiktok.com/@joyerhexwl1?_r=1&_t=ZS-9AVIpdvqvYb"
@@ -162,8 +162,8 @@ const PRODUCTOS = [
     fotos: ["fotos/di-mario/fg1507-solo.jpg", "fotos/di-mario/fg1507-caja.jpg"] },
   { id: 57, nombre: "Di Mario CS5150LS", cat: "Relojes", tags: ["Di Mario"], detalle: ["Sapphire", "Dama"], precio: 1549900,
     fotos: ["fotos/di-mario/cs5150ls-solo.jpg", "fotos/di-mario/cs5150ls-caja.jpg"] },
-  { id: 58, nombre: "Yess YPZ", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 210000,
-    fotos: ["fotos/yess-web/ypz-solo.jpg", "fotos/yess-web/ypz-caja.jpg"] },
+  { id: 74, nombre: "Yess EA3245 (1)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
+    fotos: ["fotos/yess-web/ea3245-solo.jpg", "fotos/yess-web/ea3245-caja.jpg"] },
   { id: 59, nombre: "Yess SMT241019", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 349900,
     fotos: ["fotos/yess-web/smt241019-solo.jpg", "fotos/yess-web/smt241019-caja.jpg"] },
   { id: 60, nombre: "Yess Y24076G (1)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 269900,
@@ -194,8 +194,6 @@ const PRODUCTOS = [
     fotos: ["fotos/yess-web/y24072-solo.jpg", "fotos/yess-web/y24072-caja.jpg"] },
   { id: 73, nombre: "Yess SMT230908", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
     fotos: ["fotos/yess-web/smt230908-solo.jpg", "fotos/yess-web/smt230908-caja.jpg"] },
-  { id: 74, nombre: "Yess EA3245 (1)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
-    fotos: ["fotos/yess-web/ea3245-solo.jpg", "fotos/yess-web/ea3245-caja.jpg"] },
   { id: 75, nombre: "Yess Y24076G (2)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
     fotos: ["fotos/yess-web/y24076g-2-solo.jpg", "fotos/yess-web/y24076g-2-caja.jpg"] },
   { id: 76, nombre: "Yess Y23021 (2)", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 299900,
@@ -210,6 +208,8 @@ const PRODUCTOS = [
     fotos: ["fotos/yess-web/y23020-solo.jpg", "fotos/yess-web/y23020-caja.jpg"] },
   { id: 81, nombre: "Yess S163315", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 249900,
     fotos: ["fotos/yess-web/s163315-solo.jpg", "fotos/yess-web/s163315-caja.jpg"] },
+  { id: 58, nombre: "Yess YPZ", cat: "Relojes", tags: ["Yess"], detalle: [], precio: 210000,
+    fotos: ["fotos/yess-web/ypz-solo.jpg", "fotos/yess-web/ypz-caja.jpg"] },
   { id: 82, nombre: "Q&Q QZ82J201Y (1)", cat: "Relojes", tags: ["Q&Q"], detalle: ["Hombre"], precio: 149900,
     fotos: ["fotos/qq-web/qz82j201y-1-solo.jpg", "fotos/qq-web/qz82j201y-1-caja.jpg"] },
   { id: 83, nombre: "Q&Q M164J803Y", cat: "Relojes", tags: ["Q&Q"], detalle: ["Hombre"], precio: 149900,
@@ -276,9 +276,9 @@ const PRODUCTOS = [
     fotos: ["fotos/qq-web/qa07j104y-solo.jpg", "fotos/qq-web/qa07j104y-caja.jpg"] },
   { id: 114, nombre: "Q&Q QB45J111Y", cat: "Relojes", tags: ["Q&Q"], detalle: ["Dama"], precio: 149900,
     fotos: ["fotos/qq-web/qb45j111y-solo.jpg", "fotos/qq-web/qb45j111y-caja.jpg"] },
-  { id: 115, nombre: "Rosario adiamantado (11.42 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "11.42 g"], precio: null,
+  { id: 115, nombre: "Rosario diamantado (11.42 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "11.42 g"], precio: null,
     fotos: ["fotos/web-cadenas/rosario-adiamantado-11-42.jpg"] },
-  { id: 116, nombre: "Rosario adiamantado (5.25 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "5.25 g"], precio: null, destacado: true,
+  { id: 116, nombre: "Rosario diamantado (5.25 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "5.25 g"], precio: null, destacado: true,
     fotos: ["fotos/web-cadenas/rosario-adiamantado-5-25.jpg"] },
   { id: 117, nombre: "Cadena 3 en 1 (11.85 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "11.85 g"], precio: null,
     fotos: ["fotos/web-cadenas/3-en-1-11-85.jpg"] },
@@ -286,7 +286,7 @@ const PRODUCTOS = [
     fotos: ["fotos/web-cadenas/3-en-1-23-97.jpg"] },
   { id: 119, nombre: "Cadena Bismark", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "4.42 g"], precio: null,
     fotos: ["fotos/web-cadenas/bismark.jpg"] },
-  { id: 120, nombre: "Rosario adiamantado (6.31 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "6.31 g"], precio: null,
+  { id: 120, nombre: "Rosario diamantado (6.31 g)", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "6.31 g"], precio: null,
     fotos: ["fotos/web-cadenas/rosario-adiamantado-6-31.jpg"] },
   { id: 121, nombre: "Cadena 3 carriles", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "17.04 g"], precio: null,
     fotos: ["fotos/web-cadenas/3-carriles.jpg"] },
@@ -294,7 +294,7 @@ const PRODUCTOS = [
     fotos: ["fotos/web-cadenas/3-carriles-gruesa.jpg"] },
   { id: 123, nombre: "Cadena Gucci nro 3", cat: "Cadenas", tags: ["Oro nacional"], detalle: ["Oro 18 K", "Oro nacional", "8.82 g"], precio: null,
     fotos: ["fotos/web-cadenas/gucci-nro-3.jpg"] },
-  { id: 124, nombre: "Cadena Gucci adiamantada nro 3", cat: "Cadenas", tags: ["Oro nacional"], detalle: ["Oro 18 K", "Oro nacional", "11.4 g"], precio: null,
+  { id: 124, nombre: "Cadena Gucci diamantada nro 3", cat: "Cadenas", tags: ["Oro nacional"], detalle: ["Oro 18 K", "Oro nacional", "11.4 g"], precio: null,
     fotos: ["fotos/web-cadenas/gucci-adiamantada-nro-3.jpg"] },
   { id: 125, nombre: "Cadena Cubana", cat: "Cadenas", tags: ["Oro italiano"], detalle: ["Oro 18 K", "Oro italiano", "8.2 g"], precio: null,
     fotos: ["fotos/web-cadenas/cubana.jpg"] },
@@ -356,7 +356,7 @@ const PRODUCTOS = [
     fotos: ["fotos/web-pulseras/bismark-doble-carril.jpg"] },
   { id: 154, nombre: "Pulsera Troquelada (4.3 g)", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "4.3 g"], precio: null,
     fotos: ["fotos/web-pulseras/troquelada-4-3.jpg"] },
-  { id: 155, nombre: "Pulsera Balín nro 4 adiamantada", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "1.8 g"], precio: null,
+  { id: 155, nombre: "Pulsera Balín nro 4 diamantada", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "1.8 g"], precio: null,
     fotos: ["fotos/web-pulseras/balin-nro-4-adiamantada.jpg"] },
   { id: 156, nombre: "Pulsera Troquelada (5.3 g)", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "5.3 g"], precio: null,
     fotos: ["fotos/web-pulseras/troquelada-5-3.jpg"] },
