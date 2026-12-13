@@ -26,7 +26,7 @@ const CONFIG = {
 const MENU = [
   { cat: "Cadenas",        icono: "fa-link",  subs: ["Oro italiano", "Oro nacional"] },
   { cat: "Anillos",        icono: "fa-ring",  subs: ["Caballero", "Dama", "Quinceañeras"] },
-  { cat: "Pulseras",       icono: "fa-gem",   subs: ["Oro nacional"] },
+  { cat: "Pulseras",       icono: "fa-gem",   subs: ["Oro italiano", "Oro nacional"] },
   { cat: "Aretes y dijes", icono: "fa-star",  subs: ["Aretes", "Dijes"] },
   { cat: "Relojes",        icono: "fa-clock", subs: ["Giovanni Valentino", "Di Mario", "Yess", "Q&Q"] }
 ];
@@ -350,9 +350,9 @@ const PRODUCTOS = [
     fotos: ["fotos/web-anillos/tiara-lila.jpg"] },
   { id: 151, nombre: "Anillo Tiara Celeste", cat: "Anillos", tags: ["Quinceañeras"], detalle: ["Oro nacional", "1.73 g"], precio: null,
     fotos: ["fotos/web-anillos/tiara-celeste.jpg"] },
-  { id: 152, nombre: "Pulsera Italiana bolas facetadas", cat: "Pulseras", tags: [], detalle: ["9.4 g"], precio: null,
+  { id: 152, nombre: "Pulsera Italiana bolas facetadas", cat: "Pulseras", tags: ["Oro italiano"], detalle: ["Oro italiano", "9.4 g"], precio: null,
     fotos: ["fotos/web-pulseras/italiana-bolas-facetadas.jpg"] },
-  { id: 153, nombre: "Pulsera Bismark doble carril especial", cat: "Pulseras", tags: [], detalle: ["4.0 g"], precio: null,
+  { id: 153, nombre: "Pulsera Bismark doble carril especial", cat: "Pulseras", tags: ["Oro italiano"], detalle: ["Oro italiano", "4.0 g"], precio: null,
     fotos: ["fotos/web-pulseras/bismark-doble-carril.jpg"] },
   { id: 154, nombre: "Pulsera Troquelada (4.3 g)", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "4.3 g"], precio: null,
     fotos: ["fotos/web-pulseras/troquelada-4-3.jpg"] },
@@ -364,9 +364,9 @@ const PRODUCTOS = [
     fotos: ["fotos/web-pulseras/gucci-con-placa.jpg"] },
   { id: 158, nombre: "Pulsera Corazones", cat: "Pulseras", tags: ["Oro nacional"], detalle: ["Oro nacional", "5.0 g"], precio: null, destacado: true,
     fotos: ["fotos/web-pulseras/corazones.jpg"] },
-  { id: 159, nombre: "Pulsera Denario 3 oros", cat: "Pulseras", tags: [], detalle: ["2.8 g"], precio: null,
+  { id: 159, nombre: "Pulsera Denario 3 oros", cat: "Pulseras", tags: ["Oro italiano"], detalle: ["Oro italiano", "2.8 g"], precio: null,
     fotos: ["fotos/web-pulseras/denario-3-oros.jpg"] },
-  { id: 160, nombre: "Pulsera Tipo lazo", cat: "Pulseras", tags: [], detalle: ["2.5 g"], precio: null,
+  { id: 160, nombre: "Pulsera Tipo lazo", cat: "Pulseras", tags: ["Oro italiano"], detalle: ["Oro italiano", "2.5 g"], precio: null,
     fotos: ["fotos/web-pulseras/tipo-lazo.jpg"] },
   { id: 161, nombre: "Pulsera tejida personalizable", cat: "Pulseras", tags: [], detalle: ["Tejida", "Personalizable"], precio: null,
     fotos: ["fotos/web-pulseras/tejida.jpg"] },
