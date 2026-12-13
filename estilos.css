@@ -54,7 +54,7 @@ header.scrolled::before{opacity:1}
 nav{position:relative;z-index:2}
 nav>ul{display:flex;list-style:none;gap:6px}
 nav>ul>li{position:relative}
-.nav-link{display:block;padding:10px 16px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;background:none;border:none;color:inherit;transition:color .3s}
+.nav-link{display:block;white-space:nowrap;padding:10px 16px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;background:none;border:none;color:inherit;transition:color .3s}
 nav>ul>li:hover>.nav-link,.nav-link:focus-visible{color:var(--oro)}
 
 /* Listas desplegables */
@@ -261,6 +261,9 @@ footer a:hover{color:var(--oro-claro)}
 /* ============================================================
    13. CELULAR Y TABLET
    ============================================================ */
+/* Menú de escritorio más compacto en pantallas medianas (ahora hay 5 categorías) */
+@media (min-width:901px) and (max-width:1240px){.nav-link{padding:10px 8px;letter-spacing:.1em;font-size:.74rem}}
+@media (min-width:901px) and (max-width:1000px){.nav-link{padding:10px 5px;letter-spacing:.05em;font-size:.7rem}.brand span{font-size:1.1rem;letter-spacing:.12em}}
 @media (max-width:900px){
   #menu-btn{display:inline-block}
   .brand span{font-size:1.1rem;letter-spacing:.14em}
