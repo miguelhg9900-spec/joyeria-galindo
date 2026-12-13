@@ -122,16 +122,17 @@ function piezasHTML() {                        // todo lo que va al final del <b
           <h4>Contacto</h4>
           <p class="contact-item"><i class="fas fa-location-dot"></i> <span>${esc(CONFIG.direccion)}</span></p>
           <p class="contact-item"><i class="fas fa-phone"></i> <a href="tel:+${CONFIG.whatsapp}">${esc(CONFIG.telefono)}</a></p>
-          <p class="contact-item"><i class="fab fa-whatsapp"></i> <a href="${wa}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
+          <p class="contact-item"><i class="fa-brands fa-whatsapp"></i> <a href="${wa}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
           <p class="contact-item"><i class="fas fa-clock"></i> <span>${esc(CONFIG.horario)}</span></p>
+          <p class="contact-item"><i class="fas fa-credit-card"></i> <span>Manejamos Addi y Sistecrédito</span></p>
         </div>
         <div>
           <h4>Síguenos</h4>
           <div class="social">
-            <a href="${CONFIG.facebook}" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="${CONFIG.instagram}" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="${wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            <a href="${CONFIG.tiktok}" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="${CONFIG.facebook}" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="${CONFIG.instagram}" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="${wa}" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="${CONFIG.tiktok}" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
           </div>
         </div>
       </div>
@@ -520,7 +521,7 @@ function opcionesBot() {
           }, 1400); });
     } },
     { t: "¿Cómo compro?", fn: function () {
-        responder("1) Agrega las piezas que te gusten a tu pedido.\n2) Abre tu pedido y toca “Finalizar por WhatsApp”.\n3) Se abre un chat con tu pedido ya escrito y un asesor te confirma disponibilidad, pago y entrega.\n\nPara piezas a tu medida, usa el formulario “Diseña tu pieza”.");
+        responder("1) Agrega las piezas que te gusten a tu pedido.\n2) Abre tu pedido y toca “Finalizar por WhatsApp”.\n3) Se abre un chat con tu pedido ya escrito y un asesor te confirma disponibilidad, pago y entrega. Manejamos Addi y Sistecrédito.\n\nPara piezas a tu medida, usa el formulario “Diseña tu pieza”.");
     } },
     { t: "Horario y ubicación", fn: function () {
         responder("Horario: " + CONFIG.horario + "\nDirección: " + CONFIG.direccion);
