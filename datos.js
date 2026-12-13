@@ -7,7 +7,7 @@
 /* ---------- 1. CONFIG: datos de contacto (se cambian una sola vez) ---------- */
 const CONFIG = {
   whatsapp:  "573157058575",                       // 57 = Colombia, sin espacios ni signos
-  telefono:  "+57 315 705 8575",                   // como se ve en el pie de página
+  telefono:  "+57 315 705 8575 - +57 311 541 1820",                   // como se ve en el pie de página
   horario:   "Lun a Sáb: 9:00 a.m. - 7:00 p.m.",   // CAMBIA por el horario real
   direccion: "Cra 8 #11-23, Local 118, Galería Comercial Terrazas",
   facebook:  "https://www.facebook.com/profile.php?id=61594991561558",
