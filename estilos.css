@@ -99,6 +99,22 @@ nav>ul>li:hover .sub,nav>ul>li:focus-within .sub{opacity:1;visibility:visible;tr
 .beneficio b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#fff;letter-spacing:.06em}
 .beneficio span{font-size:.85rem;font-weight:300}
 
+/* Compra a cuotas (Addi y Sistecrédito) - continúa la franja negra del inicio */
+.pagos{background:var(--negro);padding:0 6% 38px;text-align:center}
+.pagos-in{border-top:1px solid #3a3a3a;padding-top:30px}
+.pagos-titulo{font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#fff;letter-spacing:.06em;margin-bottom:16px}
+.pagos-logos{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.pago{display:flex;align-items:center;justify-content:center;gap:10px;width:240px;max-width:100%;height:64px;padding:0 24px;background:#fff;border-radius:10px;border:1px solid var(--oro)}
+.pago img{display:block;width:auto}
+.pago b{font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--negro);letter-spacing:.04em}
+.pagos-nota{margin-top:16px;font-size:.85rem;font-weight:300;color:#d9cfbb}
+/* mismo aviso, versión pequeña, en el catálogo */
+.nota-pago{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;font-size:.85rem;color:var(--suave);margin:-6px 0 16px}
+.nota-pago i{font-style:normal}
+.nota-pago img{display:block;width:auto}
+.np-addi{display:inline-flex;align-items:center;gap:6px}
+.np-addi b{font-family:var(--serif);font-size:1.05rem;font-weight:600;color:var(--negro)}
+
 /* ============================================================
    6. TÍTULOS DE SECCIÓN
    ============================================================ */
@@ -177,9 +193,6 @@ footer a:hover{color:var(--oro-claro)}
 .contact-item i{color:var(--oro);height:1.6em;display:flex;align-items:center;justify-content:center;margin:0}
 .contact-item a{display:inline;margin-bottom:0;justify-self:start}
 .contact-item span{min-width:0;overflow-wrap:anywhere}
-.nota-pago{text-align:center;font-size:.85rem;color:var(--suave);margin:-6px 0 14px}
-.nota-pago i{color:var(--oro);margin-right:6px}
-.nota-pago b{font-weight:500;color:var(--negro)}
 .footer-copy{text-align:center;font-size:.75rem;letter-spacing:.1em;margin-top:20px;color:#8a8578}
 
 /* ============================================================
